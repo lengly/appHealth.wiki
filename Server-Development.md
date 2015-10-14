@@ -1,7 +1,7 @@
 Requirements
 ===
- - `python 2.7`
- - [Google App Engine SDK python version](https://cloud.google.com/appengine/downloads)
+ - install `python 2.7`
+ - download [Google App Engine SDK, python version](https://cloud.google.com/appengine/downloads)
  - network access to google server
 
 Get code
